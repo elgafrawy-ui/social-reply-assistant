@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "المساعد الذكي",
+    "slug": "social-reply-assistant",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": false,
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0F766E"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.socialreply.assistant"
+    },
+    "android": {
+      "package": "com.socialreply.assistant",
+      "adaptiveIcon": {
+        "backgroundColor": "#0F766E"
+      }
+    },
+    "extra": {
+      "supportsRTL": true
+    }
+  }
+}

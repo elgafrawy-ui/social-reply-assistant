@@ -1,0 +1,40 @@
+services:
+  - type: web
+    name: social-reply-backend
+    runtime: docker
+    rootDir: backend
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: "4000"
+      - key: DB_PATH
+        value: /app/data/assistant.sqlite
+      - key: DEMO_MODE
+        value: "true"
+      - key: META_WEBHOOK_VERIFY_TOKEN
+        generateValue: true
+      - key: APP_API_KEY
+        generateValue: true
+      - key: META_APP_SECRET
+        sync: false
+      - key: FB_PAGE_ID
+        sync: false
+      - key: FB_PAGE_NAME
+        sync: false
+      - key: FB_PAGE_ACCESS_TOKEN
+        sync: false
+      - key: WA_PHONE_NUMBER_ID
+        sync: false
+      - key: WA_BUSINESS_ACCOUNT_ID
+        sync: false
+      - key: WA_DISPLAY_PHONE
+        sync: false
+      - key: WA_ACCESS_TOKEN
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: OPENAI_API_KEY
+        sync: false
